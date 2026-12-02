@@ -254,8 +254,8 @@
     $('notifList').innerHTML = notifs.length ? notifs.map((n) => `<div class="nf ${n.lvl || (n.good ? 'green' : 'yellow')} ${n.read ? '' : 'unread'}" data-nid="${esc(n.nid)}"><span class="ic">${n.ic}</span><div><b>${esc(n.title)}</b><small>${esc(n.sub || '')} · ${hhmm(n.ts)}</small></div></div>`).join('') : '<div class="empty">مفيش إشعارات لسه. أول ما أوردر يتحرك هتلاقيه هنا.</div>';
   }
   function openNotif(n) { n.read = true; saveN(); renderN(); $('notifPanel').classList.add('hidden'); if (n.job && state.jobs.find((j) => j.id === n.job)) { tab = n.tab || 'overview'; select(n.job); } }
-  const REC = /\.(mp3|wav|m4a|ogg|aac|flac|webm|mp4|mov|mkv|3gp|opus)$/i;
-  function missingOf(j) { const m = []; if (!j.files.some((f) => f.kind === 'audio' || REC.test(f.name))) m.push('التسجيل الصوتي'); if (!j.files.some((f) => f.kind === 'image')) m.push('صور (سكرين شوتس / الفورم)'); return m; }
+  const REC = /\.(mp3|wav|m4a|ogg|aac|flac|webm|mp4|mov|mkv|3gp|opus|amr|wma|aiff|zip|rar|7z)$/i;
+  function missingOf(j) { const m = []; if (!j.files.some((f) => f.kind === 'audio' || REC.test(f.name))) m.push('التسجيل الصوتي'); if (!j.files.some((f) => f.kind === 'image' || /\.(heic|heif|zip|rar|7z)$/i.test(f.name))) m.push('صور (سكرين شوتس / الفورم)'); return m; }
   function notifyDiff(data) {
     const cur = new Map(data.jobs.map((j) => [j.id, j])), handled = new Set((data.orders || []).filter((o) => o.handled).map((o) => o.id));
     if (!prevJobs) {

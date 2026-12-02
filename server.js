@@ -48,8 +48,8 @@ const validId = (id) => /^job-[A-Za-z0-9_-]{6,60}$/.test(id || '');
 const jobDir = (id) => path.join(JOBS, id);
 const kindOf = (name) => {
   const e = path.extname(name).toLowerCase();
-  if (['.mp3', '.wav', '.m4a', '.ogg', '.aac', '.flac', '.webm'].includes(e)) return 'audio';
-  if (['.png', '.jpg', '.jpeg', '.gif', '.webp', '.bmp'].includes(e)) return 'image';
+  if (['.mp3', '.wav', '.m4a', '.ogg', '.aac', '.flac', '.webm', '.amr', '.opus', '.wma', '.3gp', '.aiff', '.mp4', '.mov', '.mkv'].includes(e)) return 'audio';
+  if (['.png', '.jpg', '.jpeg', '.gif', '.webp', '.bmp', '.heic', '.heif'].includes(e)) return 'image';
   return 'other';
 };
 const send = (res, code, body, headers = {}) => {

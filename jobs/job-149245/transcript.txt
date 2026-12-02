@@ -1,0 +1,11 @@
+Job 149245 — Riyad Bank Website Lead (Auto Lease), Salem
+Request submitted on riyadbank.com (confirmation with reference no. 29140927463); callback from 8001242020 on 17/11/2026 (Tuesday) 11:33 AM, 3:26 per call log (recording 3:21).
+
+[00:00] Agent: معكم شادن بنك الرياض، وقت مناسب للاتصال؟
+[00:05] Agent: يا هلا فيك أستاذ، عندك طلب استفسار بخصوص تمويل سيارة، كيف أقدر أساعدك؟
+[00:17-00:44] Customer: متى أستلم السيارة؟ Agent: راتبك محوّل؟ — نعم؛ تصدر الموافقة وتكمل الإجراءات عن طريق الوكالة.
+[00:57-01:58] Customer: كم الفوائد؟ Agent: إيش السيارة؟ — هيونداي الوعلان، قسط شهري، راتب محوّل؛ النسبة بعد العرض 3.52.
+[02:12-02:30] Customer: المستندات؟ Agent: تعريف بالراتب وصورة الهوية وصورة رخصة القيادة. Customer: رسوم إدارية؟ Agent: التفاصيل بعد رفع الطلب وصدور الموافقة.
+[02:50-03:21] Customer: أفكر وأرجع. Agent: عندك أي استفسار آخر؟ شكراً لاختيارك بنك الرياض، في أمان الله.
+
+Notes: no hold, no silence >10 s mid-call. Not mentioned: eligibility, loan amount, tenor, monthly payment, down payment, insurance, admin fees amount.

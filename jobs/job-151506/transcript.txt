@@ -1,0 +1,7 @@
+151506 (9:15; Rakan phone Business SIM; today 5:44 PM 9 min; mp4 end 2026-12-01 17:53:55 → 1/12): ENGLISH → Rakan, Mass, English form. SI — Activate Online Banking.
+EN IVR: password invalid ×2 → new request 1 → transfer [01:09] → privacy notice → "All agents are currently busy" + music loops → agent [07:37] (6:28 wait; no apology)
+[07:37] Agent: "بنك الرياض [unclear] how can help you?" (name unclear) → "How can help you, mister?"
+[07:43] C: How can I activate my online banking account? → need active debit card, sign in on Riyad Bank Online website, then app.
+[08:04] password? → first time: website Riyad Online/Google → Sign in → New username → ID/Iqama + 8 digits on card → create username & password → back to app.
+[09:10] "Thank you, thank you for call Bank Riyad, mister. Have a nice day." (no "anything else" asked; did not ask name)
+No hold. Agent English weak but understandable.

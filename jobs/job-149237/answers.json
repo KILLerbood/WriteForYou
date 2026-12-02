@@ -1,0 +1,306 @@
+{
+ "jobId": "149237",
+ "answers": {
+  "Z1": {
+   "question": "Z1. Shopper Name",
+   "answer": "Rakan",
+   "why": "اسم المتسوق",
+   "note": "",
+   "q_ar": "اسم المتسوق"
+  },
+  "Z2": {
+   "question": "Z2. Shopper Gender",
+   "answer": "Male",
+   "why": "ذكر",
+   "note": "",
+   "q_ar": "جنس المتسوق"
+  },
+  "Z3": {
+   "question": "Z3. Nationality",
+   "answer": "Saudi",
+   "why": "سعودي",
+   "note": "",
+   "q_ar": "الجنسية"
+  },
+  "Z4": {
+   "question": "Z4. Segment",
+   "answer": "Mass Segment",
+   "why": "Mass",
+   "note": "",
+   "q_ar": "الشريحة"
+  },
+  "Z4.1": {
+   "question": "Z4.1. Language used for the call",
+   "answer": "English",
+   "why": "English",
+   "note": "",
+   "q_ar": "لغة المكالمة"
+  },
+  "Z5": {
+   "question": "Z5. Scenario",
+   "answer": "Service Request",
+   "why": "Service Request",
+   "note": "",
+   "q_ar": "السيناريو"
+  },
+  "Z5.sub": {
+   "question": "Sub-scenario",
+   "answer": "Add Beneficiary and International Transfer",
+   "why": "Add Beneficiary and International Transfer",
+   "note": "",
+   "q_ar": "السيناريو الفرعي"
+  },
+  "Z6": {
+   "question": "Z6. Time of call",
+   "answer": "19:11:33",
+   "why": "سجل المكالمات / الوقت المتاح",
+   "note": "",
+   "q_ar": "وقت بدء المكالمة"
+  },
+  "Z7": {
+   "question": "Z7. Time ending the call",
+   "answer": "19:20:59",
+   "why": "سجل المكالمات / الوقت المتاح",
+   "note": "",
+   "q_ar": "وقت إنهاء المكالمة"
+  },
+  "Z8": {
+   "question": "Z8. Call Date",
+   "answer": "30/11/2026",
+   "why": "الوقت مستنتج من بيانات الملف",
+   "note": "",
+   "q_ar": "تاريخ الاتصال"
+  },
+  "Z9": {
+   "question": "Z9. Call Day",
+   "answer": "Monday",
+   "why": "Monday",
+   "note": "",
+   "q_ar": "يوم الاتصال"
+  },
+  "IVR1": {
+   "question": "Did you connect to Riyad Bank successfully from the first time?",
+   "answer": "Yes",
+   "why": "I connected on the first attempt and reached the IVR.",
+   "note": "",
+   "q_ar": "هل اتصلت ببنك الرياض بنجاح من المحاولة الأولى؟"
+  },
+  "IVR2": {
+   "question": "Any issues with the IVR?",
+   "answer": "No",
+   "why": "I had no problems with the IVR; I followed the options until I reached a new request and the transfer to an agent.",
+   "note": "",
+   "q_ar": "هل واجهت مشكلات في الرد الآلي؟"
+  },
+  "IVR3": {
+   "question": "Was the IVR easy to understand & follow?",
+   "answer": "Yes",
+   "why": "The instructions were clear and I navigated the menu easily.",
+   "note": "",
+   "q_ar": "هل كان الرد الآلي سهل الفهم والمتابعة؟"
+  },
+  "IVR4": {
+   "question": "Was the CSR option clearly defined and easy to find?",
+   "answer": "Yes",
+   "why": "The option to speak to a customer service agent was clear and easy to find.",
+   "note": "",
+   "q_ar": "هل كان خيار الموظف واضحًا وسهل الوصول؟"
+  },
+  "PB1": {
+   "question": "Able to sign in to Phone Banking?",
+   "answer": "No",
+   "why": "I did not enter my password, so I could not sign in to Phone Banking.",
+   "note": "",
+   "q_ar": "هل تمكنت من تسجيل الدخول إلى الهاتف المصرفي؟"
+  },
+  "RA1": {
+   "question": "Connected to a CSR on the first attempt?",
+   "answer": "Yes",
+   "why": "I was connected to an agent on the first attempt.",
+   "note": "",
+   "q_ar": "هل تم توصيلك بموظف من المحاولة الأولى؟"
+  },
+  "RA2": {
+   "question": "Waiting time per attempt",
+   "answer": "00:05:17",
+   "why": "مدة الانتظار",
+   "note": "",
+   "q_ar": "وقت الانتظار لكل محاولة"
+  },
+  "RA3": {
+   "question": "Reached the CSR within 4 seconds?",
+   "answer": "No",
+   "why": "I did not reach the agent within 4 seconds; I waited 5 minutes and 17 seconds.",
+   "note": "",
+   "q_ar": "هل وصلت للموظف خلال 4 ثوانٍ؟"
+  },
+  "RA4": {
+   "question": "Did the CSR apologize for the waiting time?",
+   "answer": "No",
+   "why": "The agent did not apologize for the long wait.",
+   "note": "",
+   "q_ar": "هل اعتذر الموظف عن وقت الانتظار؟"
+  },
+  "CO1": {
+   "question": "CSR mentioned Riyad Bank's name in the greeting?",
+   "answer": "No",
+   "why": "The greeting did not mention Riyad Bank; he said «السلام عليكم، معك … كيف أقدر أخدمك؟».",
+   "note": "",
+   "q_ar": "هل ذكر الموظف اسم بنك الرياض؟"
+  },
+  "CO2": {
+   "question": "CSR stated their own name?",
+   "answer": "No",
+   "why": "His name was unclear in the greeting.",
+   "note": "",
+   "q_ar": "هل ذكر الموظف اسمه؟"
+  },
+  "CO3": {
+   "question": "CSR asked \"How can I help you\"?",
+   "answer": "Yes",
+   "why": "He asked how he could help me.",
+   "note": "",
+   "q_ar": "هل سأل \"كيف يمكنني مساعدتك؟\""
+  },
+  "CO4": {
+   "question": "Agent asked for your name?",
+   "answer": "Yes",
+   "why": "He asked for my name and then called me “Mr. Rakan”.",
+   "note": "",
+   "q_ar": "هل طلب الموظف التعرف باسمك؟"
+  },
+  "CA1": {
+   "question": "CSR communicated in your preferred language?",
+   "answer": "Yes",
+   "why": "The agent spoke English with me without any difficulty.",
+   "note": "",
+   "q_ar": "هل تواصل بلغتك المفضلة؟"
+  },
+  "CA2": {
+   "question": "CSR tone clear and understandable?",
+   "answer": "Yes",
+   "why": "His voice was clear and understandable throughout the call.",
+   "note": "",
+   "q_ar": "هل كانت نبرة الموظف واضحة؟"
+  },
+  "CA3": {
+   "question": "CSR gave full attention?",
+   "answer": "Yes",
+   "why": "He listened to my request and gave me his attention.",
+   "note": "",
+   "q_ar": "هل منحك الموظف اهتمامه الكامل؟"
+  },
+  "CA4": {
+   "question": "CSR had a helpful attitude?",
+   "answer": "Yes",
+   "why": "He was helpful in explaining the steps.",
+   "note": "",
+   "q_ar": "هل كان الموظف متعاونًا؟"
+  },
+  "CA5": {
+   "question": "CSR was polite?",
+   "answer": "Yes",
+   "why": "He was polite throughout the call.",
+   "note": "",
+   "q_ar": "هل كان الموظف مهذبًا؟"
+  },
+  "CA6": {
+   "question": "Too much background noise?",
+   "answer": "No",
+   "why": "I did not hear any background noise from other agents.",
+   "note": "",
+   "q_ar": "هل كان هناك ضجيج في الخلفية؟"
+  },
+  "CA7": {
+   "question": "Agent used your name during the interaction?",
+   "answer": "Yes",
+   "why": "He called me “Mr. Rakan” during the call.",
+   "note": "",
+   "q_ar": "هل خاطبك باسمك؟"
+  },
+  "CA8": {
+   "question": "Agent silent for more than 10 seconds?",
+   "answer": "No",
+   "why": "The agent was not silent for more than 10 seconds.",
+   "note": "",
+   "q_ar": "هل صمت الموظف أكثر من 10 ثوانٍ؟"
+  },
+  "OH1": {
+   "question": "Did the agent put you on hold?",
+   "answer": "Yes",
+   "why": "He put me on hold once for about 29 seconds to check.",
+   "note": "",
+   "q_ar": "هل وضعك الموظف على الانتظار؟"
+  },
+  "OH2": {
+   "question": "Did the agent ask your permission to put you on hold?",
+   "answer": "Yes",
+   "why": "He asked “Mr. Rakan, can you give me a second?” before the hold.",
+   "note": "",
+   "q_ar": "هل استأذنك الموظف قبل وضعك على الانتظار؟"
+  },
+  "OH3": {
+   "question": "Did the hold duration exceed 60 seconds?",
+   "answer": "No",
+   "why": "The hold lasted about 29 seconds, less than 60 seconds.",
+   "note": "",
+   "q_ar": "هل تجاوزت مدة الانتظار 60 ثانية؟"
+  },
+  "OH5": {
+   "question": "Exact time you were placed on hold",
+   "answer": "00:00:29",
+   "why": "مدة الانتظار الإجمالية",
+   "note": "",
+   "q_ar": "الوقت الذي وُضعت فيه على الانتظار"
+  },
+  "OH6": {
+   "question": "Did the agent apologize/thank you for waiting and mention your name?",
+   "answer": "Yes",
+   "why": "He said “Thank you for waiting, Mr. Rakan”, but he did not apologize.",
+   "note": "",
+   "q_ar": "هل اعتذر وشكرك على الانتظار وذكر اسمك؟"
+  },
+  "CQ1.yn": {
+   "question": "Technical difficulties during the call?",
+   "answer": "No",
+   "why": "I had no technical difficulties during the call.",
+   "note": "",
+   "q_ar": "هل واجهت صعوبات تقنية؟"
+  },
+  "CL1": {
+   "question": "CSR asked if you need further assistance?",
+   "answer": "Yes",
+   "why": "He asked “Anything else, Mr. Rakan?”.",
+   "note": "",
+   "q_ar": "هل سأل إن كنت بحاجة لمساعدة أخرى؟"
+  },
+  "CL2": {
+   "question": "Agent mentioned your name during closing?",
+   "answer": "Yes",
+   "why": "He used my name when asking if I needed anything else.",
+   "note": "",
+   "q_ar": "هل ذكر اسمك عند الإغلاق؟"
+  },
+  "CL3": {
+   "question": "Farewell: \"Thank you for contacting Riyad Bank\"?",
+   "answer": "Yes",
+   "why": "He said “Thank you for calling Riyad Bank, have a great day”.",
+   "note": "",
+   "q_ar": "هل ودّعك بشكر الاتصال ببنك الرياض؟"
+  },
+  "CL4": {
+   "question": "Mentioned transfer to the evaluation survey?",
+   "answer": "No",
+   "why": "He did not mention that the call would be transferred to the evaluation survey.",
+   "note": "",
+   "q_ar": "هل ذكر التحويل لتقييم المكالمة؟"
+  },
+  "OV1": {
+   "question": "Overall experience (1-5)",
+   "answer": "3 - Fair",
+   "why": "The agent explained the beneficiary steps clearly and was polite, but I waited more than 5 minutes, he did not introduce himself clearly, and he did not mention the survey.",
+   "note": "",
+   "q_ar": "التقييم العام"
+  }
+ }
+}

@@ -1,0 +1,325 @@
+{
+ "jobId": "149251",
+ "answers": {
+  "Z1": {
+   "question": "Z1. Shopper Name",
+   "answer": "Zaid Saleh",
+   "why": "الاسم كما ناداني به الموظف «الأستاذ زيد صالح»",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "Z2": {
+   "question": "Z2. Shopper Gender",
+   "answer": "Male",
+   "why": "ذكر",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "Z3": {
+   "question": "Z3. Nationality",
+   "answer": "Saudi",
+   "why": "سعودي",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "Z4": {
+   "question": "Z4. Scenario",
+   "answer": "Auto Lease",
+   "why": "التمويل التأجيري للسيارات",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "Z4.1": {
+   "question": "Z4.1. What platform did you use?",
+   "answer": "Website",
+   "why": "قدّمتُ الطلب عبر موقع البنك",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "Z5": {
+   "question": "Z5. Time of call (start)",
+   "answer": "—",
+   "why": "غير معروف — لا يوجد سجل مكالمات",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "Z6": {
+   "question": "Z6. Time ending the call",
+   "answer": "—",
+   "why": "مدة المكالمة 6:06 دقيقة",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "Z7": {
+   "question": "Z7. Call back Date",
+   "answer": "—",
+   "why": "غير معروف",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "Z8": {
+   "question": "Z8. Call back Day",
+   "answer": "—",
+   "why": "غير معروف",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "A1": {
+   "question": "A1. Were you able to submit the request successfully?",
+   "answer": "Yes",
+   "why": "«مبروك! تم تقديم طلبك للتمويل التأجيري من بنك الرياض بنجاح»",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "A2": {
+   "question": "A2. Were you notified that the request has been submitted successfully?",
+   "answer": "Yes",
+   "why": "رسالة تأكيد مع رقم المرجع 29150183992",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "B1": {
+   "question": "B1. Call back within 1 working day?",
+   "answer": "—",
+   "why": "غير محدد — تاريخ المكالمة غير معروف",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "C1": {
+   "question": "C1. Greeted using your name?",
+   "answer": "Yes",
+   "why": "«الأستاذ زيد صالح؟»",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "C2": {
+   "question": "C2. Mentioned Riyad Bank's name?",
+   "answer": "Yes",
+   "why": "«معك عبدالعزيز من الإدارة العامة لبنك الرياض، الوقت مناسب للاتصال؟»",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "C3": {
+   "question": "C3. Stated own name?",
+   "answer": "Yes",
+   "why": "«عبدالعزيز»",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "D1": {
+   "question": "D1. Tone clear?",
+   "answer": "Yes",
+   "why": "مفهوم، بعيد قليلًا في البداية",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "D2": {
+   "question": "D2. Full attention?",
+   "answer": "Yes",
+   "why": "انتظرني حتى أركّب السماعة",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "D3": {
+   "question": "D3. Helpful attitude?",
+   "answer": "Yes",
+   "why": "حسب لي قسطًا مبدئيًا",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "D4": {
+   "question": "D4. Polite?",
+   "answer": "Yes",
+   "why": "«طال عمرك»، «خذ راحتك»",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "D5": {
+   "question": "D5. Too much background noise?",
+   "answer": "No",
+   "why": "لا ضوضاء",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H1": {
+   "question": "H1. Addressed the exact inquiry?",
+   "answer": "Yes",
+   "why": "تحدث عن طلب التمويل التأجيري المرفوع أونلاين",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H2": {
+   "question": "H2. Asked about the car (make/model/year/new or used)?",
+   "answer": "No",
+   "why": "سأل عن القيمة فقط",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H3": {
+   "question": "H3. Eligibility criteria?",
+   "answer": "Yes",
+   "why": "حد أدنى 7,000 ريال لجهة عمل معتمدة، والالتزامات",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H4": {
+   "question": "H4. Required documents?",
+   "answer": "Yes",
+   "why": "رخصة سارية، كشف 3 أشهر، بيان مدد وأجور",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H5": {
+   "question": "H5. Features/advantages?",
+   "answer": "Yes",
+   "why": "أقساط شهرية أو 50/50، وإعادة جدولة الدفعة الأخيرة",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H6": {
+   "question": "H6. Estimated loan amount?",
+   "answer": "No",
+   "why": "لم يذكر مبلغ التمويل مباشرة",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H7": {
+   "question": "H7. Estimated APR?",
+   "answer": "Yes",
+   "why": "5.19%، وإجمالي الفائدة 25,431 ريالًا",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H8": {
+   "question": "H8. Financing period (tenor)?",
+   "answer": "Yes",
+   "why": "خمس سنوات",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H9": {
+   "question": "H9. Estimated monthly payment?",
+   "answer": "Yes",
+   "why": "1,555 ريالًا شاملًا التأمين",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H10": {
+   "question": "H10. Estimated down payment?",
+   "answer": "Yes",
+   "why": "17,000 ريال، والأخيرة 46,673 ريالًا (40%)",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H11": {
+   "question": "H11. Steps to apply?",
+   "answer": "Yes",
+   "why": "موافقة مبدئية ثم تواصل المندوب",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H12": {
+   "question": "H12. Insurance type and company?",
+   "answer": "No",
+   "why": "التأمين مشمول ويختلف بالسجل المروري، دون نوع أو شركة",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H13": {
+   "question": "H13. Administrative fees?",
+   "answer": "No",
+   "why": "قال مبدئيًا لا يوجد والحسبة الدقيقة عند المندوب",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "I1": {
+   "question": "I1. Open-ended questions?",
+   "answer": "No",
+   "why": "أسئلة مباشرة",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "I2": {
+   "question": "I2. Highlighted offers/advantages?",
+   "answer": "No",
+   "why": "لا عروض",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "I3": {
+   "question": "I3. Proactivity?",
+   "answer": "Yes",
+   "why": "بادر بالحسبة وإعادة الجدولة",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "I4": {
+   "question": "I4. Cross-sell?",
+   "answer": "No",
+   "why": "لم يعرض منتجات أخرى",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "J1": {
+   "question": "J1. Technical difficulties?",
+   "answer": "No",
+   "why": "الصوت بعيد قليلًا في البداية فقط",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "K1": {
+   "question": "K1. Mentioned your name at closing?",
+   "answer": "No",
+   "why": "لم يذكر اسمي عند الإنهاء",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "K2": {
+   "question": "K2. Farewell 'Thank you for contacting Riyad Bank'?",
+   "answer": "Yes",
+   "why": "«شكراً لاختيارك بنك الرياض، يومك سعيد»",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  }
+ }
+}

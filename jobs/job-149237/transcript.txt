@@ -1,0 +1,8 @@
+149237 (9:25; EN; mp4 end 2026-11-30 19:20:59 Riyadh → start ~19:11; screenshot 7:11 PM call 00:06; log shows 7:05 PM 3 min = 151501's call, same phone/evening battery 68→72→75→82): Rakan Saleh, ENGLISH → Mass, form in English.
+EN IVR: password not entered → … → transfer [00:44] → privacy notice → "All agents are currently busy" [01:26] + music loops → agent [06:54] (≈5:17 after queue start; no apology for wait)
+[06:54] Agent: السلام عليكم، معك [unclear] كيف أقدر أخدمك؟ → "Yes, sir. How can I help you?"
+[07:00] C: I want to add a beneficiary, steps please. → name? Rakan Saleh → "Mr. Rakan, can you give me a second" [07:26–07:55] 29 s → "Thank you for waiting, Mr. Rakan." (no apology)
+[07:59] steps: app → Transfer icon at bottom → Add a beneficiary → enter his bank account info.
+[08:40] C: How can I do international transfer? → add beneficiary info, regular transfer, "there is a commission" (amount not stated).
+[09:17] Anything else, Mr. Rakan? [09:20] Thank you for calling Riyad Bank, have a great [day].
+Hold 00:00:29. Agent name unclear.

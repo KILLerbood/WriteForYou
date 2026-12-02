@@ -1,0 +1,325 @@
+{
+ "jobId": "149245",
+ "answers": {
+  "Z1": {
+   "question": "Z1. Shopper Name",
+   "answer": "Salem",
+   "why": "اسم المتسوق كما ظهر في نموذج الطلب",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "Z2": {
+   "question": "Z2. Shopper Gender",
+   "answer": "Male",
+   "why": "أنا متسوق ذكر",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "Z3": {
+   "question": "Z3. Nationality",
+   "answer": "Saudi",
+   "why": "الجنسية سعودية",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "Z4": {
+   "question": "Z4. Scenario",
+   "answer": "Auto Lease",
+   "why": "استفسرتُ عن التمويل التأجيري للسيارات",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "Z4.1": {
+   "question": "Z4.1. What platform did you use?",
+   "answer": "Website",
+   "why": "قدّمتُ الطلب عبر الموقع الإلكتروني للبنك",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "Z5": {
+   "question": "Z5. Time of call (start)",
+   "answer": "11:33:00",
+   "why": "وقت بدء المكالمة كما ظهر في سجل المكالمات (11:33 ص)",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "Z6": {
+   "question": "Z6. Time ending the call",
+   "answer": "11:36:26",
+   "why": "مدة المكالمة 3 دقائق و26 ثانية",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "Z7": {
+   "question": "Z7. Call back Date",
+   "answer": "11/17/2026",
+   "why": "تاريخ المكالمة الواردة من رقم البنك",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "Z8": {
+   "question": "Z8. Call back Day",
+   "answer": "Tuesday",
+   "why": "الثلاثاء",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "A1": {
+   "question": "A1. Were you able to submit the request successfully?",
+   "answer": "Yes",
+   "why": "قدّمتُ الطلب عبر الموقع وظهرت لي رسالة نجاح برقم مرجعي",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "A2": {
+   "question": "A2. Were you notified that the request has been submitted successfully?",
+   "answer": "Yes",
+   "why": "ظهرت شاشة تهنئة تؤكد تقديم الطلب برقم مرجعي 29140927463",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "B1": {
+   "question": "B1. Did you receive a call back within 1 working day?",
+   "answer": "Yes",
+   "why": "وصلتني مكالمة من البنك في اليوم نفسه، أي خلال يوم عمل واحد",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "C1": {
+   "question": "C1. Did the agent welcome and greet you using your name?",
+   "answer": "No",
+   "why": "لم تخاطبني الموظفة باسمي في التحية، واكتفت بقول «يا هلا فيك أستاذ»",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "C2": {
+   "question": "C2. Did the agent mention Riyad Bank's name in the greeting?",
+   "answer": "Yes",
+   "why": "عرّفت بنفسها قائلة «معكم شادن بنك الرياض» وسألت إن كان الوقت مناسبًا",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "C3": {
+   "question": "C3. Did the agent state their own name?",
+   "answer": "Yes",
+   "why": "ذكرت اسمها «شادن» في بداية المكالمة",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "D1": {
+   "question": "D1. Was the agent tone clear and understandable?",
+   "answer": "Yes",
+   "why": "كان صوتها واضحًا ومفهومًا طوال المكالمة",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "D2": {
+   "question": "D2. Did the agent give you full attention?",
+   "answer": "Yes",
+   "why": "أعطتني اهتمامها وتابعت أسئلتي واحدًا تلو الآخر",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "D3": {
+   "question": "D3. Did the agent have a helpful attitude?",
+   "answer": "Yes",
+   "why": "كانت متعاونة وحرصت على الإجابة عن كل استفساراتي",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "D4": {
+   "question": "D4. Was the agent polite?",
+   "answer": "Yes",
+   "why": "كانت مهذبة في حديثها وودّعتني بلطف",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "D5": {
+   "question": "D5. Was there too much noise from other agents?",
+   "answer": "No",
+   "why": "لم أسمع ضوضاء مزعجة من موظفين آخرين",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H1": {
+   "question": "H1. Did the agent address the exact inquiry you submitted?",
+   "answer": "Yes",
+   "why": "تناولت طلبي بخصوص التمويل التأجيري للسيارة الذي قدّمته عبر الموقع",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H2": {
+   "question": "H2. Did the agent ask about the car you are considering?",
+   "answer": "Yes",
+   "why": "سألتني أي سيارة أريد وهل الأقساط شهرية، ولم تسأل عن سنة الصنع",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H3": {
+   "question": "H3. Did the agent mention the eligibility criteria?",
+   "answer": "No",
+   "why": "لم تذكر شروط الأهلية، واكتفت بسؤالي إن كان راتبي محوّلًا",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H4": {
+   "question": "H4. Did the agent refer to the required documents?",
+   "answer": "Yes",
+   "why": "ذكرت التعريف بالراتب وصورة الهوية وصورة رخصة القيادة",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H5": {
+   "question": "H5. Did the agent explain the features/advantages?",
+   "answer": "Yes",
+   "why": "أوضحت سرعة الإجراءات وإمكانية إلغاء الطلب إن لم يناسبني العرض",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H6": {
+   "question": "H6. Did the agent mention the estimated loan amount?",
+   "answer": "No",
+   "why": "لم تذكر مبلغ التمويل المتوقع",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H7": {
+   "question": "H7. Did the agent mention the estimated APR?",
+   "answer": "Yes",
+   "why": "ذكرت نسبة 3.52% بعد العرض على هيونداي لدى الوعلان",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H8": {
+   "question": "H8. Did the agent mention the financing period (tenor)?",
+   "answer": "No",
+   "why": "لم تذكر مدة التمويل",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H9": {
+   "question": "H9. Did the agent mention the estimated monthly payment?",
+   "answer": "No",
+   "why": "لم تذكر القسط الشهري",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H10": {
+   "question": "H10. Did the agent mention the estimated down payment?",
+   "answer": "No",
+   "why": "لم تذكر الدفعة المقدمة",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H11": {
+   "question": "H11. Did the agent mention the steps for creating a vehicle lease?",
+   "answer": "Yes",
+   "why": "شرحت أن الطلب يُرفع ثم تصدر الموافقة وأكمل عبر الوكالة",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H12": {
+   "question": "H12. Did the agent mention the insurance type and company?",
+   "answer": "No",
+   "why": "لم تتطرق إلى التأمين",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "H13": {
+   "question": "H13. Did the agent provide administrative fees?",
+   "answer": "No",
+   "why": "سألتها عن الرسوم الإدارية فلم تذكر قيمتها",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "I1": {
+   "question": "I1. Did the agent ask open-ended questions?",
+   "answer": "Yes",
+   "why": "سألتني «كيف أقدر أساعدك؟» و«إيش السيارة اللي تبيها؟»",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "I2": {
+   "question": "I2. Did the agent highlight offers or advantages?",
+   "answer": "Yes",
+   "why": "أشارت إلى عرض هيونداي لدى الوعلان وسرعة الإنجاز",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "I3": {
+   "question": "I3. Did the agent demonstrate proactivity?",
+   "answer": "No",
+   "why": "كانت تجيب عمّا أسأل عنه فقط",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "I4": {
+   "question": "I4. Did the agent cross-sell other products?",
+   "answer": "No",
+   "why": "لم تعرض أي منتج آخر",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "J1": {
+   "question": "J1. Did you encounter technical difficulties?",
+   "answer": "No",
+   "why": "لم أواجه صعوبات تقنية تُذكر",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "K1": {
+   "question": "K1. Did the agent mention your name during the closing?",
+   "answer": "No",
+   "why": "لم تذكر اسمي عند إنهاء المكالمة",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  },
+  "K2": {
+   "question": "K2. Did the agent say 'Thank you for contacting Riyad Bank'?",
+   "answer": "Yes",
+   "why": "ختمت بقولها «شكرًا لاختيارك بنك الرياض، في أمان الله»",
+   "note": "",
+   "second": null,
+   "q_ar": ""
+  }
+ }
+}
